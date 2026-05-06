@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<title>Wi-Fi Connected but No Internet Access</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="An overview of how to address when Wi-Fi appears to be connected, but internet access is limited.">
+		<link rel="stylesheet" href="css/styles.css">
+	</head>
+
+	<body>
+		<header>
+			<h1>Wi-Fi Connected but No Internet Access</h1>
+		</header>
+
+		<nav>
+    		<ul>
+        		<li><a href="index.html">HOME</a></li>
+				<li>|</li>
+        		<li><a href="contact.html">CONTACT</a></li>
+    		</ul>
+		</nav>
+
+		<main>
+			<section>
+
+				<p><strong>Issue:</strong> Wi-Fi Connected but No Internet Access</p>
+
+				<p><strong>What it looks like:</strong> The computer shows it is connected to a Wi-Fi network, but websites will not load, apps cannot reach the internet, or Windows shows "No Internet" despite being connected.</p>
+
+				<p><strong>Common Symptoms</strong></p>
+				<ul>
+					<li>Wi-Fi icon shows connected but pages fail to load</li>
+					<li>"Connected, No Internet" message in Windows</li>
+					<li>DNS errors or timeouts in the browser</li>
+					<li>Other devices may or may not have internet access</li>
+					<li>Online applications fail to connect</li>
+				</ul>
+
+				<p><strong>Likely Causes</strong></p>
+				<ul>
+					<li>Router or modem connectivity issue</li>
+					<li>Incorrect IP or DNS configuration</li>
+					<li>Driver or network adapter problems</li>
+					<li>Firewall or VPN interference</li>
+					<li>ISP outage</li>
+				</ul>
+
+				<p><strong>Diagnosis Process</strong></p>
+				<ol>
+					<li><strong>Check other devices:</strong> Determine if the issue is device-specific or network-wide.</li>
+					<li><strong>Restart networking hardware:</strong> Power cycle the router and modem.</li>
+					<li><strong>Check IP configuration:</strong> Use <code>ipconfig</code> to verify a valid IP address and gateway.</li>
+					<li><strong>Test connectivity:</strong> Ping the router and a public address (e.g., 8.8.8.8).</li>
+					<li><strong>Disable VPNs or firewalls temporarily:</strong> Rule out software blocking connectivity.</li>
+				</ol>
+
+				<p><strong>Resolution Steps (Recommended Order)</strong></p>
+				<ol>
+					<li><strong>Reconnect to the network:</strong> Forget the Wi-Fi network and reconnect.</li>
+					<li><strong>Reset network adapter:</strong> Disable and re-enable the adapter in Network Settings.</li>
+					<li><strong>Flush DNS and renew IP:</strong> Use <code>ipconfig /flushdns</code> and <code>ipconfig /renew</code>.</li>
+					<li><strong>Update or reinstall network drivers:</strong> Install the latest drivers from the manufacturer.</li>
+					<li><strong>Perform a Windows Network Reset:</strong> Use this if configuration issues persist.</li>
+				</ol>
+
+				<p><strong>Verification</strong></p>
+				<ul>
+					<li>Websites load normally</li>
+					<li>No "No Internet" warning</li>
+					<li>Stable connection after reboot</li>
+				</ul>
+
+				<p><strong>Prevention Tips</strong></p>
+				<ul>
+					<li>Keep network drivers updated</li>
+					<li>Avoid installing multiple VPN clients simultaneously</li>
+					<li>Reboot networking equipment periodically</li>
+					<li>Use automatic IP and DNS settings unless required otherwise</li>
+				</ul>
+
+			</section>
+		</main>
+
+		<footer>
+        	<p>&copy; 2026 Jordan Whalen. All rights reserved.</p>
+		</footer>
+	</body>
+</html>
